@@ -1,9 +1,7 @@
 name: Node.js CI/CD
 
 on:
-  # push:
-  #   paths:
-        
+  push:        
   workflow_dispatch:
 
 jobs:
@@ -13,6 +11,3 @@ jobs:
         steps:
             - name: Checkout code
               uses: actions/checkout@v2
-            
-
-              
