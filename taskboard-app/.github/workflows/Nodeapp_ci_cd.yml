@@ -1,7 +1,10 @@
 name: Node.js CI/CD
 
 on:
-  push:        
+
+  push:
+    branches:
+      - main
   workflow_dispatch:
 
 jobs:
