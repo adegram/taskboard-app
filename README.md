@@ -42,6 +42,7 @@ taskboard/
 - [Node.js 20+](https://nodejs.org/)
 - [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 
+ 
 ---
 
 ### Run Locally (without Docker)
