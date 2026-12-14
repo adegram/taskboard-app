@@ -1,6 +1,6 @@
 # TASKBOARD
 
-A lightweight Kanban-style task management web app built with Node.js and Express. Designed to be containerized and deployed anywhere Docker runs — including locally and on AWS ECS.
+A lightweight Kanban-style task management web app built with Node.js and Express. Designed to be containerized and deployed anywhere Docker runs — including locally and on AWS ECS.  
 
 ---
 
@@ -15,6 +15,7 @@ A lightweight Kanban-style task management web app built with Node.js and Expres
 | Container | Docker (multi-stage build) |
 
 ---
+
 
 ## Project Structure
 
