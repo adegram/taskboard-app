@@ -16,7 +16,6 @@ A lightweight Kanban-style task management web app built with Node.js and Expres
 
 ---
 
-
 ## Project Structure
 
 ```
